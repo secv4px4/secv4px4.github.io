@@ -1,0 +1,1255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天空软件官网_软件下载与安卓应用_系统工具与办公效率</title>
+<meta name="description" content="天空软件官网提供 Windows 与安卓软件下载、系统工具、办公效率、影音播放、开发辅助等分类条目，含版本更新记录、下载热度与安全说明，适合需要挑选安装软件的用户查阅。">
+<meta name="keywords" content="软件下载站,系统工具合集,安卓应用市场,办公效率软件,软件版本更新">
+<style>
+:root{
+  --brand:#1256c9;
+  --brand-deep:#0b3c92;
+  --brand-soft:#e8f0fd;
+  --accent:#f2870a;
+  --accent-soft:#fdf1e2;
+  --ink:#141a24;
+  --ink-2:#3c4657;
+  --ink-3:#68738a;
+  --line:#e2e7f0;
+  --line-2:#eef1f7;
+  --bg:#f5f7fb;
+  --panel:#ffffff;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 1px 2px rgba(18,40,80,.06),0 8px 24px -12px rgba(18,40,80,.18);
+  --shadow-lg:0 2px 4px rgba(18,40,80,.06),0 18px 40px -18px rgba(18,40,80,.28);
+  --sticky-h:112px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);
+  background:var(--bg);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 16px)}
+
+/* ---------- 吸顶区 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#eaf1ff;font-size:13px;
+}
+.notice-inner{
+  max-width:1360px;margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.notice b{color:#fff}
+.notice .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+.notice a{color:#fff;border-bottom:1px dashed rgba(255,255,255,.6);padding-bottom:1px}
+.notice .spacer{flex:1}
+
+.site-header{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(18,40,80,.04);
+}
+.header-inner{
+  max-width:1360px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:40px;height:40px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-text .cn{font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--brand-deep)}
+.brand-text .en{font-size:10px;letter-spacing:2px;color:var(--ink-3);font-weight:600}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
+.main-nav a{
+  padding:7px 11px;border-radius:999px;font-size:14px;color:var(--ink-2);
+  font-weight:500;white-space:nowrap;transition:.15s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.header-tools{display:flex;align-items:center;gap:10px}
+.search-box{
+  display:flex;align-items:center;gap:6px;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 12px;
+}
+.search-box input{
+  border:0;background:transparent;font-size:13.5px;width:150px;
+  color:var(--ink);outline:none;padding:4px 0;
+}
+.search-box input::placeholder{color:#9aa4b8}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  font-size:13px;padding:5px 13px;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--brand);color:#fff;font-weight:600;font-size:14px;
+  padding:9px 18px;border-radius:999px;border:0;cursor:pointer;
+  box-shadow:0 6px 16px -8px rgba(18,86,201,.8);transition:.18s;
+}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-weight:600;font-size:14px;padding:8px 17px;border-radius:999px;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+
+/* ---------- 通用 ---------- */
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+.section{padding:34px 0 8px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:21px;font-weight:800;letter-spacing:.3px;color:var(--ink);
+  display:flex;align-items:center;gap:10px;
+}
+.sec-head h2::before{
+  content:"";width:5px;height:20px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head .lead{font-size:13.5px;color:var(--ink-3);margin-top:2px}
+.sec-head .more{font-size:13px;color:var(--brand);font-weight:600;white-space:nowrap}
+.sec-head .more:hover{text-decoration:underline}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.tag{
+  display:inline-block;font-size:11.5px;line-height:1.6;padding:1px 8px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:600;white-space:nowrap;
+}
+.tag.orange{background:var(--accent-soft);color:#a35a02}
+.tag.grey{background:#eef1f7;color:var(--ink-3)}
+.meta{font-size:12.5px;color:var(--ink-3);display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 340px at 88% -10%,rgba(18,86,201,.20),transparent 70%),
+    radial-gradient(600px 300px at 5% 110%,rgba(242,135,10,.14),transparent 70%),
+    linear-gradient(160deg,#0d1a33 0%,#102a55 42%,#123a76 100%);
+  color:#e9f0ff;
+}
+.hero-grid-lines{
+  position:absolute;inset:0;opacity:.35;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(70% 80% at 60% 40%,#000,transparent 78%);
+}
+.hero-inner{
+  position:relative;max-width:1360px;margin:0 auto;padding:52px 20px 56px;
+  display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:44px;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  padding:5px 13px;border-radius:999px;color:#d7e4ff;margin-bottom:18px;
+}
+.hero-badge .pulse{width:7px;height:7px;border-radius:50%;background:#5ce08a;box-shadow:0 0 0 4px rgba(92,224,138,.2)}
+.hero h1{
+  font-size:42px;line-height:1.18;font-weight:900;letter-spacing:1px;color:#fff;
+  margin-bottom:16px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(92deg,#ffd27a,#f2870a);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.desc{
+  font-size:15.5px;line-height:1.85;color:#c4d4f0;max-width:560px;margin-bottom:24px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-actions .btn-primary{background:linear-gradient(92deg,#f2870a,#e06a00);box-shadow:0 10px 24px -10px rgba(242,135,10,.9)}
+.hero-actions .btn-primary:hover{background:linear-gradient(92deg,#e06a00,#c65c00)}
+.hero-actions .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.28);color:#eaf1ff}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;border-color:#fff}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding-top:20px;max-width:520px}
+.hero-stats .n{font-size:23px;font-weight:800;color:#fff;line-height:1.2}
+.hero-stats .l{font-size:12.5px;color:#9db4d8}
+
+/* 首屏视觉：软件窗口构图 */
+.hero-visual{position:relative}
+.win{
+  background:#fff;border-radius:14px;box-shadow:var(--shadow-lg);overflow:hidden;
+  transform:rotate(-1.2deg);border:1px solid rgba(255,255,255,.4);
+}
+.win-bar{
+  display:flex;align-items:center;gap:7px;padding:10px 14px;background:#f2f5fb;border-bottom:1px solid var(--line);
+}
+.win-bar i{width:10px;height:10px;border-radius:50%;display:block}
+.win-bar i:nth-child(1){background:#ff5f57}
+.win-bar i:nth-child(2){background:#febc2e}
+.win-bar i:nth-child(3){background:#28c840}
+.win-bar span{margin-left:8px;font-size:11.5px;color:var(--ink-3);font-weight:600;letter-spacing:.4px}
+.win-body{padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px;background:#fff}
+.app-tile{
+  display:flex;align-items:center;gap:9px;padding:9px 10px;border:1px solid var(--line-2);
+  border-radius:10px;background:#fafbfe;
+}
+.app-ico{
+  width:32px;height:32px;border-radius:9px;flex:none;display:grid;place-items:center;
+  font-size:13px;font-weight:800;color:#fff;
+}
+.app-tile .t{font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.3}
+.app-tile .s{font-size:10.5px;color:var(--ink-3);line-height:1.3}
+.win-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 16px;background:#f7f9fd;border-top:1px solid var(--line-2);font-size:11.5px;color:var(--ink-3);
+}
+.win-foot .ok{color:#0f8a4a;font-weight:700;display:flex;align-items:center;gap:5px}
+.float-card{
+  position:absolute;right:-10px;bottom:-22px;background:#fff;border-radius:12px;
+  box-shadow:var(--shadow-lg);padding:12px 16px;border:1px solid var(--line);
+  transform:rotate(1.4deg);min-width:178px;
+}
+.float-card .k{font-size:11px;color:var(--ink-3);font-weight:600}
+.float-card .v{font-size:18px;font-weight:800;color:var(--brand-deep);line-height:1.25}
+.float-card .v small{font-size:11.5px;color:var(--accent);font-weight:700;margin-left:4px}
+
+/* ---------- 主体布局 ---------- */
+.layout{
+  display:grid;grid-template-columns:186px minmax(0,1fr) 262px;gap:26px;
+  align-items:start;padding-top:26px;padding-bottom:30px;
+}
+.rail{position:sticky;top:calc(var(--sticky-h) + 14px);display:flex;flex-direction:column;gap:16px}
+.rail-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.rail-title{
+  font-size:12px;font-weight:800;letter-spacing:1.5px;color:var(--ink-3);
+  text-transform:uppercase;margin-bottom:10px;
+}
+.chan-list{display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 9px;border-radius:var(--radius-sm);font-size:13.5px;color:var(--ink-2);font-weight:500;
+}
+.chan-list a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.chan-list a .c{font-size:11px;color:#9aa4b8;font-variant-numeric:tabular-nums}
+.chan-list a:hover .c{color:var(--brand)}
+.rank-list{counter-reset:r;display:flex;flex-direction:column;gap:9px}
+.rank-list li{display:flex;gap:9px;align-items:flex-start;counter-increment:r;font-size:13px;line-height:1.55}
+.rank-list li::before{
+  content:counter(r);flex:none;width:18px;height:18px;border-radius:5px;
+  background:#eef1f7;color:var(--ink-3);font-size:11px;font-weight:800;
+  display:grid;place-items:center;margin-top:2px;
+}
+.rank-list li:nth-child(-n+3)::before{background:var(--brand);color:#fff}
+.rank-list .rn{font-weight:600;color:var(--ink-2)}
+.rank-list .rd{display:block;font-size:11.5px;color:var(--ink-3)}
+.uplist{display:flex;flex-direction:column;gap:11px}
+.uplist li{font-size:12.5px;line-height:1.5}
+.uplist .u-name{font-weight:700;color:var(--ink)}
+.uplist .u-info{color:var(--ink-3);font-size:11.5px}
+.uplist .u-time{color:var(--brand);font-size:11.5px;font-weight:600}
+
+.main-col{min-width:0;display:flex;flex-direction:column;gap:26px}
+.card-block{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+
+/* 概览 */
+.overview-body{font-size:14.5px;line-height:1.95;color:var(--ink-2)}
+.overview-body p+p{margin-top:12px}
+.overview-body strong{color:var(--ink);font-weight:700}
+.ov-foot{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px;
+  border-top:1px dashed var(--line);padding-top:16px;
+}
+.ov-foot div{font-size:12.5px;color:var(--ink-3)}
+.ov-foot b{display:block;font-size:19px;color:var(--brand-deep);font-weight:800;line-height:1.3}
+
+/* 精选卡片 */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:13px;font-weight:600;padding:5px 14px;border-radius:999px;cursor:pointer;transition:.15s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.pick-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.pick{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:.18s;
+}
+.pick:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:#c9d8f2}
+.pick-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eef1f7}
+.pick-img img{width:100%;height:100%;object-fit:cover}
+.pick-img .badge{
+  position:absolute;left:10px;top:10px;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;
+}
+.pick-body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.pick-body h3{font-size:15px;font-weight:800;line-height:1.4;color:var(--ink)}
+.pick-body .look{font-size:12.8px;line-height:1.7;color:var(--ink-3);flex:1}
+.pick-tags{display:flex;gap:5px;flex-wrap:wrap}
+.pick-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  border-top:1px solid var(--line-2);padding-top:9px;font-size:11.5px;color:var(--ink-3);
+}
+.pick-foot .hot{color:var(--accent);font-weight:800}
+.no-result{
+  display:none;padding:26px;text-align:center;color:var(--ink-3);font-size:13.5px;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fafbfe;
+}
+
+/* 动态列表 */
+.news-list{display:flex;flex-direction:column}
+.news-list li{
+  display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;
+  padding:11px 0;border-bottom:1px dashed var(--line-2);align-items:baseline;
+}
+.news-list li:last-child{border-bottom:0}
+.news-list .when{font-size:12px;color:var(--brand);font-weight:700;font-variant-numeric:tabular-nums}
+.news-list .what{font-size:14px;color:var(--ink-2);line-height:1.65}
+.news-list .what b{color:var(--ink);font-weight:700}
+.news-list .what span{color:var(--ink-3)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:11px}
+.cat{
+  display:flex;flex-direction:column;gap:4px;padding:13px 14px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:#fafbfe;transition:.16s;
+}
+.cat:hover{background:var(--brand-soft);border-color:#bcd2f4}
+.cat b{font-size:14px;color:var(--ink);font-weight:800}
+.cat span{font-size:11.8px;color:var(--ink-3);line-height:1.5}
+
+/* 深度解析 */
+.article{font-size:15px;line-height:2;color:var(--ink-2)}
+.article h3{
+  font-size:17px;font-weight:800;color:var(--ink);margin:26px 0 10px;
+  padding-left:12px;border-left:4px solid var(--brand);line-height:1.4;
+}
+.article h3:first-child{margin-top:0}
+.article p{margin-bottom:12px}
+.article ul{margin:8px 0 14px;display:flex;flex-direction:column;gap:7px}
+.article ul li{position:relative;padding-left:20px;font-size:14.3px;line-height:1.85}
+.article ul li::before{
+  content:"";position:absolute;left:4px;top:11px;width:6px;height:6px;border-radius:2px;
+  background:var(--accent);
+}
+.article strong{color:var(--ink);font-weight:700}
+.article .quote{
+  background:#f7f9fd;border-left:4px solid var(--accent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  padding:13px 16px;font-size:13.8px;color:var(--ink-2);margin:14px 0;
+}
+
+/* 体验指南步骤 */
+.steps{display:flex;flex-direction:column;gap:0}
+.step{
+  display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:16px 0;
+  border-bottom:1px dashed var(--line-2);
+}
+.step:last-child{border-bottom:0}
+.step-n{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--brand),var(--brand-deep));color:#fff;
+  font-weight:800;font-size:15px;box-shadow:0 6px 14px -8px rgba(18,86,201,.9);
+}
+.step h3{font-size:15.5px;font-weight:800;margin-bottom:5px;color:var(--ink)}
+.step p{font-size:13.8px;line-height:1.85;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:9px}
+.faq-list details{
+  border:1px solid var(--line);border-radius:var(--radius-sm);background:#fafbfe;overflow:hidden;
+}
+.faq-list details[open]{background:#fff;border-color:#c9d8f2;box-shadow:var(--shadow)}
+.faq-list summary{
+  cursor:pointer;list-style:none;padding:13px 16px;font-size:14.3px;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";font-size:18px;font-weight:700;color:var(--brand);line-height:1;flex:none;
+  transition:.2s;
+}
+.faq-list details[open] summary::after{content:"–"}
+.faq-list .ans{padding:0 16px 15px;font-size:13.8px;line-height:1.9;color:var(--ink-2)}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:12px}
+.cmt{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 14px;background:#fafbfe;
+  display:flex;flex-direction:column;gap:7px;
+}
+.cmt-top{display:flex;align-items:center;gap:8px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11.5px;font-weight:800;color:#fff;
+}
+.cmt-name{font-size:12.8px;font-weight:700;color:var(--ink)}
+.cmt-name span{font-weight:500;color:var(--ink-3);font-size:11px;margin-left:6px}
+.cmt-text{font-size:13px;line-height:1.75;color:var(--ink-2)}
+.cmt-text b{color:var(--brand-deep);font-weight:700}
+
+/* 资讯 */
+.info-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.info{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:10px;
+  border:1px solid var(--line);border-radius:var(--radius-sm);background:#fff;transition:.16s;
+}
+.info:hover{border-color:#c9d8f2;box-shadow:var(--shadow)}
+.info img{width:96px;height:78px;object-fit:cover;border-radius:6px}
+.info h3{font-size:13.6px;font-weight:800;line-height:1.5;margin-bottom:3px}
+.info .d{font-size:11px;color:var(--brand);font-weight:700;margin-bottom:3px}
+.info p{font-size:12px;color:var(--ink-3);line-height:1.6}
+
+/* 相关推荐 标签索引 */
+.rel-grid{display:flex;flex-wrap:wrap;gap:8px}
+.rel-grid a{
+  display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;
+  border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--ink-2);background:#fff;transition:.15s;
+}
+.rel-grid a:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.rel-grid a i{font-style:normal;font-size:11px;color:var(--ink-3)}
+.rel-grid a:hover i{color:#cfe0fb}
+
+/* 榜单时间线 */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{
+  content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand),#cfe0fb);
+}
+.tl-item{position:relative;padding:0 0 18px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-21px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand);
+}
+.tl-item .ver{font-size:13.6px;font-weight:800;color:var(--ink)}
+.tl-item .ver em{font-style:normal;font-size:11px;color:var(--ink-3);font-weight:600;margin-left:8px}
+.tl-item p{font-size:12.8px;color:var(--ink-2);line-height:1.7;margin-top:3px}
+
+/* 页尾 */
+.site-footer{
+  margin-top:14px;background:#0d1a33;color:#a9bbd8;font-size:13px;
+}
+.footer-inner{max-width:1360px;margin:0 auto;padding:42px 20px 22px}
+.footer-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px}
+.f-brand .brand-text .cn{color:#fff}
+.f-brand .brand-text .en{color:#7b8fb3}
+.f-brand p{margin-top:12px;line-height:1.85;font-size:12.8px;color:#8ea3c4;max-width:320px}
+.f-col h4{font-size:13px;font-weight:800;color:#fff;margin-bottom:11px;letter-spacing:.5px}
+.f-col ul{display:flex;flex-direction:column;gap:7px}
+.f-col a{font-size:12.8px;color:#8ea3c4}
+.f-col a:hover{color:#fff}
+.footer-note{
+  margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:#7186a8;line-height:1.8;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .layout{grid-template-columns:186px minmax(0,1fr)}
+  .rail-right{grid-column:1/-1;position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+  .hero h1{font-size:36px}
+  .hero-visual{max-width:520px}
+}
+@media (max-width:1024px){
+  :root{--sticky-h:104px}
+  .header-inner{gap:12px}
+  .search-box input{width:110px}
+  .ov-foot{grid-template-columns:repeat(2,1fr)}
+  .footer-top{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  .rail-left{position:static}
+  .chan-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .chan-list a{background:#fafbfe;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.8px}
+  .chan-list a .c{display:none}
+}
+@media (max-width:740px){
+  :root{--sticky-h:150px}
+  body{font-size:14.5px}
+  .notice-inner{font-size:12px;padding:6px 14px}
+  .header-inner{padding:10px 14px}
+  .main-nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .main-nav a{background:#f5f7fb;font-size:13px;padding:6px 12px}
+  .header-tools{order:2;margin-left:auto}
+  .search-box input{width:88px;font-size:13px}
+  .search-box button{padding:5px 10px}
+  .wrap{padding:0 14px}
+  .hero-inner{padding:34px 14px 40px}
+  .hero h1{font-size:29px;letter-spacing:.5px}
+  .hero p.desc{font-size:14.5px}
+  .hero-stats{gap:20px}
+  .hero-stats .n{font-size:19px}
+  .float-card{display:none}
+  .card-block{padding:18px 15px}
+  .sec-head h2{font-size:18px}
+  .pick-grid{grid-template-columns:1fr 1fr;gap:11px}
+  .pick-body{padding:10px 11px 11px}
+  .pick-body h3{font-size:13.6px}
+  .pick-body .look{font-size:12px}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .cmt-grid{grid-template-columns:1fr}
+  .info-list{grid-template-columns:1fr}
+  .news-list li{grid-template-columns:66px minmax(0,1fr);gap:10px}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .article{font-size:14.3px}
+  .article h3{font-size:15.5px}
+}
+@media (max-width:400px){
+  .pick-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice" role="region" aria-label="站内更新公告">
+    <div class="notice-inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span><b>11 月 25 日更新</b>：本周新增 14 个软件条目，<a href="/#latest">压缩工具与系统清理分类</a>同步上线 6 个新版安装包</span>
+      <span class="spacer"></span>
+      <span>今日热门下载榜已刷新 · <a href="/#rank">查看榜单</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/#top" aria-label="天空软件官网首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="天空软件图形标志">
+          <defs>
+            <linearGradient id="lgSky" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2a7bf0"/>
+              <stop offset="1" stop-color="#0b3c92"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lgSky)"/>
+          <path d="M9 26.5c0-3.2 2.6-5.8 5.8-5.8.6 0 1.2.1 1.7.3 1.2-2.9 4-4.9 7.3-4.9 4.4 0 7.9 3.5 7.9 7.9 0 .4 0 .8-.1 1.2 1.4.6 2.4 2 2.4 3.6 0 2.2-1.8 4-4 4H13c-2.2 0-4-1.8-4-4z" fill="#fff" opacity=".95"/>
+          <path d="M16 33.2h8.4" stroke="#f2870a" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="cn">天空软件官网</span>
+          <span class="en">SKY SOFTWARE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/#pick">精选推荐</a>
+        <a href="/#latest">最新更新</a>
+        <a href="/#category">分类</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">下载指南</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#comment">用户评论</a>
+        <a href="/#news">相关资讯</a>
+      </nav>
+
+      <div class="header-tools">
+        <form class="search-box" role="search" onsubmit="return false;">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索软件条目</label>
+          <input id="q" type="search" placeholder="搜索软件名称…" autocomplete="off" aria-label="搜索软件条目">
+          <button type="button" id="searchBtn">查找</button>
+        </form>
+        <a class="btn-primary" href="/#latest">下载入口</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge"><span class="pulse" aria-hidden="true"></span>软件库已收录 12,480 个条目 · 今日更新 14 个</span>
+        <h1>天空软件官网</h1>
+        <p class="desc">一个按用途归类的软件条目库：从 Windows 系统工具、压缩解压、驱动管理，到安卓端办公效率、影音播放与开发辅助，每个条目都标注版本号、更新日期、安装包体积与安全说明，方便你在下载前判断是否需要。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="/#pick">浏览精选条目</a>
+          <a class="btn-ghost" href="/#guide">查看下载判断指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="n">12,480</div><div class="l">软件条目总量</div></div>
+          <div><div class="n">9</div><div class="l">一级分类</div></div>
+          <div><div class="n">14</div><div class="l">本周新增</div></div>
+          <div><div class="n">2026-11-25</div><div class="l">最近一次同步</div></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="win">
+          <div class="win-bar"><i></i><i></i><i></i><span>天空软件 · 条目列表</span></div>
+          <div class="win-body">
+            <div class="app-tile"><span class="app-ico" style="background:#2a7bf0">7Z</span><span><span class="t">极速解压 7.2</span><br><span class="s">压缩解压 · 12.4 MB</span></span></div>
+            <div class="app-tile"><span class="app-ico" style="background:#f2870a">清</span><span><span class="t">清风系统清理</span><br><span class="s">系统工具 · 28.6 MB</span></span></div>
+            <div class="app-tile"><span class="app-ico" style="background:#0f8a4a">驱</span><span><span class="t">驱动精灵助手</span><br><span class="s">驱动管理 · 41.2 MB</span></span></div>
+            <div class="app-tile"><span class="app-ico" style="background:#8a4bd6">笔</span><span><span class="t">轻笔记 Pro</span><br><span class="s">办公效率 · 62.0 MB</span></span></div>
+            <div class="app-tile"><span class="app-ico" style="background:#c9302c">播</span><span><span class="t">云图播放器</span><br><span class="s">影音播放 · 35.8 MB</span></span></div>
+            <div class="app-tile"><span class="app-ico" style="background:#0b6fa8">码</span><span><span class="t">轻量代码编辑器</span><br><span class="s">开发辅助 · 78.5 MB</span></span></div>
+          </div>
+          <div class="win-foot"><span class="ok">✓ 安装包已校验</span><span>更新于 2026-11-25 09:30</span></div>
+        </div>
+        <div class="float-card">
+          <div class="k">今日下载热度</div>
+          <div class="v">86,412 <small>↑ 12%</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主体三栏 -->
+  <div class="wrap layout">
+
+    <!-- 左频道索引 -->
+    <aside class="rail rail-left" aria-label="频道索引">
+      <div class="rail-card">
+        <div class="rail-title">软件频道</div>
+        <nav class="chan-list" aria-label="软件频道导航">
+          <a href="/#category">系统工具 <span class="c">2,140</span></a>
+          <a href="/#category">压缩解压 <span class="c">486</span></a>
+          <a href="/#category">驱动管理 <span class="c">312</span></a>
+          <a href="/#category">办公效率 <span class="c">1,268</span></a>
+          <a href="/#category">影音播放 <span class="c">894</span></a>
+          <a href="/#category">安全防护 <span class="c">540</span></a>
+          <a href="/#category">开发辅助 <span class="c">1,032</span></a>
+          <a href="/#category">安卓应用 <span class="c">3,206</span></a>
+          <a href="/#category">图形图像 <span class="c">716</span></a>
+        </nav>
+      </div>
+      <div class="rail-card">
+        <div class="rail-title">版本速递</div>
+        <ul class="uplist">
+          <li><span class="u-name">极速解压 7.2.1</span><br><span class="u-info">修复大文件分卷校验</span><br><span class="u-time">今天 09:30</span></li>
+          <li><span class="u-name">清风系统清理 5.8</span><br><span class="u-info">新增浏览器缓存扫描</span><br><span class="u-time">今天 08:12</span></li>
+          <li><span class="u-name">轻笔记 Pro 3.4</span><br><span class="u-info">支持 Markdown 表格</span><br><span class="u-time">昨天 21:10</span></li>
+          <li><span class="u-name">云图播放器 12.6</span><br><span class="u-info">H.266 解码优化</span><br><span class="u-time">11 月 23 日</span></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 中主内容 -->
+    <div class="main-col">
+
+      <!-- 1 主题概览 -->
+      <section class="card-block section" id="overview" style="padding-top:24px">
+        <div class="sec-head">
+          <div>
+            <h2>软件下载领域概览</h2>
+            <div class="lead">系统工具、办公效率与安卓应用的主要方向与当前值得关注的内容</div>
+          </div>
+        </div>
+        <div class="overview-body">
+          <p>软件下载这件事，本质上是在解决三类需求：一是<strong>让电脑跑得更顺</strong>，对应系统清理、驱动更新、启动项管理这类系统工具；二是<strong>完成具体的工作任务</strong>，比如压缩分卷、批量重命名、PDF 转换、笔记同步这类办公效率软件；三是<strong>消费内容或创作内容</strong>，包括影音播放、截图录屏、图片处理与代码编辑器。天空软件官网的条目就是按这三条主线组织起来的，每个条目都会给出安装包体积、支持的系统版本、最近更新日期和是否包含捆绑安装。</p>
+          <p>当前值得关注的方向有几个。压缩解压类目在 11 月迎来一波集中更新，主流工具普遍加入了对 Zstandard 压缩格式的支持，解压速度相比传统方案有明显提升；系统清理类工具开始强调“只清理可再生成文件”，减少误删风险，清风系统清理 5.8 就在更新说明里明确列出了扫描白名单。办公效率方向，本地优先的笔记工具热度持续上升，轻笔记 Pro 3.4 新增的 Markdown 表格编辑是本月讨论较多的功能点。安卓应用端的拍照修图与文件管理两类条目下载量增长最快，其中文件管理类更受关注，因为它直接关系到手机存储空间。</p>
+          <p>挑选软件时最容易被忽略的两个指标，是<strong>安装包体积</strong>与<strong>更新频率</strong>。体积过大的工具型软件往往塞入了用不到的功能模块；而长期不更新的软件，可能在新版操作系统上出现兼容问题。天空软件官网在每个条目页都会保留历史版本记录，方便你在新版出现问题时回退到上一个稳定版本。</p>
+          <div class="ov-foot">
+            <div><b>2,140</b>系统工具条目</div>
+            <div><b>1,268</b>办公效率条目</div>
+            <div><b>3,206</b>安卓应用条目</div>
+            <div><b>486</b>压缩解压条目</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 精选推荐 -->
+      <section class="card-block" id="pick">
+        <div class="sec-head">
+          <div>
+            <h2>精选软件条目推荐</h2>
+            <div class="lead">按使用场景挑选，每一条都写明具体用途与版本信息</div>
+          </div>
+          <a class="more" href="/#latest">查看全部更新 →</a>
+        </div>
+
+        <div class="filter-bar" id="filterBar" role="group" aria-label="按分类筛选精选条目">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="系统工具" aria-pressed="false">系统工具</button>
+          <button class="chip" type="button" data-cat="压缩解压" aria-pressed="false">压缩解压</button>
+          <button class="chip" type="button" data-cat="办公效率" aria-pressed="false">办公效率</button>
+          <button class="chip" type="button" data-cat="影音播放" aria-pressed="false">影音播放</button>
+          <button class="chip" type="button" data-cat="开发辅助" aria-pressed="false">开发辅助</button>
+          <button class="chip" type="button" data-cat="安卓应用" aria-pressed="false">安卓应用</button>
+        </div>
+
+        <div class="pick-grid" id="pickGrid">
+
+          <article class="pick" data-cat="压缩解压">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-jieya72/400/300" width="400" height="300" loading="lazy" alt="极速解压 7.2 软件界面封面"><span class="badge">本周更新</span></div>
+            <div class="pick-body">
+              <h3>极速解压 7.2.1</h3>
+              <p class="look">支持 ZIP、7Z、RAR、TAR 与 Zstandard 五种主流格式，分卷压缩包可自动按顺序识别。7.2.1 修复了大文件分卷校验失败的问题，适合经常处理超过 4GB 素材包的用户。</p>
+              <div class="pick-tags"><span class="tag">压缩解压</span><span class="tag grey">Windows</span><span class="tag orange">12.4 MB</span></div>
+              <div class="pick-foot"><span>版本 7.2.1</span><span class="hot">热度 98</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="系统工具">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-qingfeng58/400/300" width="400" height="300" loading="lazy" alt="清风系统清理 5.8 扫描界面封面"><span class="badge">新版</span></div>
+            <div class="pick-body">
+              <h3>清风系统清理 5.8</h3>
+              <p class="look">扫描临时文件、浏览器缓存、更新残留与回收站，5.8 版加入浏览器缓存分类和清理白名单，可在扫描结果里逐项取消勾选，避免误删正在使用的配置文件。</p>
+              <div class="pick-tags"><span class="tag">系统工具</span><span class="tag grey">Windows</span><span class="tag orange">28.6 MB</span></div>
+              <div class="pick-foot"><span>版本 5.8</span><span class="hot">热度 95</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="办公效率">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-biji34/400/300" width="400" height="300" loading="lazy" alt="轻笔记 Pro 3.4 编辑器界面封面"></div>
+            <div class="pick-body">
+              <h3>轻笔记 Pro 3.4</h3>
+              <p class="look">本地优先的笔记工具，数据默认存在本机，支持 Markdown 编辑与表格插入。3.4 版补上了表格行列调整和导出 PDF 时的分页控制，适合整理会议记录与读书笔记。</p>
+              <div class="pick-tags"><span class="tag">办公效率</span><span class="tag grey">Windows / 安卓</span><span class="tag orange">62.0 MB</span></div>
+              <div class="pick-foot"><span>版本 3.4</span><span class="hot">热度 92</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="影音播放">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-yuntu126/400/300" width="400" height="300" loading="lazy" alt="云图播放器 12.6 播放窗口封面"></div>
+            <div class="pick-body">
+              <h3>云图播放器 12.6</h3>
+              <p class="look">覆盖 MKV、MP4、AVI 与 H.266 编码视频，支持外挂字幕自动匹配与音频轨道切换。12.6 优化了 4K 视频的硬件解码占用，老笔记本播放高码率片源时风扇噪音明显降低。</p>
+              <div class="pick-tags"><span class="tag">影音播放</span><span class="tag grey">Windows</span><span class="tag orange">35.8 MB</span></div>
+              <div class="pick-foot"><span>版本 12.6</span><span class="hot">热度 90</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="系统工具">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-qudong41/400/300" width="400" height="300" loading="lazy" alt="驱动精灵助手 4.1 驱动检测列表封面"></div>
+            <div class="pick-body">
+              <h3>驱动精灵助手 4.1</h3>
+              <p class="look">检测主板、显卡、网卡与声卡驱动版本，给出可回退的旧版驱动列表。4.1 版增加了离线驱动包导出，方便给无法联网的旧机器安装网卡驱动。</p>
+              <div class="pick-tags"><span class="tag">系统工具</span><span class="tag grey">Windows</span><span class="tag orange">41.2 MB</span></div>
+              <div class="pick-foot"><span>版本 4.1</span><span class="hot">热度 88</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="开发辅助">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-daima21/400/300" width="400" height="300" loading="lazy" alt="轻量代码编辑器 2.1 代码高亮界面封面"></div>
+            <div class="pick-body">
+              <h3>轻量代码编辑器 2.1</h3>
+              <p class="look">启动速度快于主流 IDE，内置语法高亮、正则查找替换与多光标编辑。2.1 支持插件市场按语言筛选，前端调试与脚本改写这类轻量场景不必再开重型工具。</p>
+              <div class="pick-tags"><span class="tag">开发辅助</span><span class="tag grey">Windows / macOS</span><span class="tag orange">78.5 MB</span></div>
+              <div class="pick-foot"><span>版本 2.1</span><span class="hot">热度 87</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="办公效率">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-pdf508/400/300" width="400" height="300" loading="lazy" alt="文档转换工坊 5.0 PDF 转换界面封面"></div>
+            <div class="pick-body">
+              <h3>文档转换工坊 5.0</h3>
+              <p class="look">支持 PDF 与 Word、Excel、图片之间的双向转换，5.0 版加入批量处理队列与扫描件文字识别。合同归档、资料整理这类重复工作可以一次拖入多个文件。</p>
+              <div class="pick-tags"><span class="tag">办公效率</span><span class="tag grey">Windows</span><span class="tag orange">54.3 MB</span></div>
+              <div class="pick-foot"><span>版本 5.0</span><span class="hot">热度 85</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="安卓应用">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-wenjian33/400/300" width="400" height="300" loading="lazy" alt="随身文件管家 3.3 安卓文件管理封面"></div>
+            <div class="pick-body">
+              <h3>随身文件管家 3.3</h3>
+              <p class="look">安卓端文件管理工具，按图片、视频、安装包、文档分类展示存储占用。3.3 版加入重复文件识别与微信缓存单独清理入口，适合存储空间经常告急的手机。</p>
+              <div class="pick-tags"><span class="tag">安卓应用</span><span class="tag grey">Android 9+</span><span class="tag orange">18.9 MB</span></div>
+              <div class="pick-foot"><span>版本 3.3</span><span class="hot">热度 84</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="安卓应用">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-xiutu27/400/300" width="400" height="300" loading="lazy" alt="像素修图 2.7 安卓修图界面封面"></div>
+            <div class="pick-body">
+              <h3>像素修图 2.7</h3>
+              <p class="look">手机端图片处理应用，提供曲线、色阶与局部蒙版三类调整工具。2.7 版优化了大尺寸照片的编辑内存占用，导出时可选择保留原图 EXIF 信息。</p>
+              <div class="pick-tags"><span class="tag">安卓应用</span><span class="tag grey">Android 10+</span><span class="tag orange">46.2 MB</span></div>
+              <div class="pick-foot"><span>版本 2.7</span><span class="hot">热度 82</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="影音播放">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-luping19/400/300" width="400" height="300" loading="lazy" alt="屏幕录制台 1.9 录制参数设置封面"></div>
+            <div class="pick-body">
+              <h3>屏幕录制台 1.9</h3>
+              <p class="look">录制屏幕、摄像头与系统声音，支持区域录制与鼠标高亮。1.9 版加入录制中暂停与分段保存，讲课时临时打断不必重新开一个文件。</p>
+              <div class="pick-tags"><span class="tag">影音播放</span><span class="tag grey">Windows</span><span class="tag orange">33.1 MB</span></div>
+              <div class="pick-foot"><span>版本 1.9</span><span class="hot">热度 80</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="系统工具">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-qidong66/400/300" width="400" height="300" loading="lazy" alt="启动项管理器 6.6 开机自启列表封面"></div>
+            <div class="pick-body">
+              <h3>启动项管理器 6.6</h3>
+              <p class="look">列出开机自启程序、计划任务与浏览器插件，标注每项的来源与占用时间。6.6 版新增“禁用后观察”模式，可以先关掉再开机验证，出问题一键恢复。</p>
+              <div class="pick-tags"><span class="tag">系统工具</span><span class="tag grey">Windows</span><span class="tag orange">9.8 MB</span></div>
+              <div class="pick-foot"><span>版本 6.6</span><span class="hot">热度 79</span></div>
+            </div>
+          </article>
+
+          <article class="pick" data-cat="开发辅助">
+            <div class="pick-img"><img src="https://picsum.photos/seed/tiankong-jiekou48/400/300" width="400" height="300" loading="lazy" alt="接口调试助手 4.8 请求测试面板封面"></div>
+            <div class="pick-body">
+              <h3>接口调试助手 4.8</h3>
+              <p class="look">发送 HTTP 请求、保存请求集合与环境变量，支持导入 Postman 格式文件。4.8 版加入响应结果对比视图，改接口前后可以直接看出字段差异。</p>
+              <div class="pick-tags"><span class="tag">开发辅助</span><span class="tag grey">Windows / macOS</span><span class="tag orange">92.4 MB</span></div>
+              <div class="pick-foot"><span>版本 4.8</span><span class="hot">热度 77</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="no-result" id="noResult">没有匹配的软件条目，换一个关键词试试，例如“压缩”“清理”“笔记”。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="card-block" id="latest">
+        <div class="sec-head">
+          <div>
+            <h2>最新更新与热播动态</h2>
+            <div class="lead">2026 年 11 月 25 日前后 30 天内的条目变动</div>
+          </div>
+        </div>
+        <ul class="news-list">
+          <li><span class="when">今天 09:30</span><span class="what"><b>极速解压 7.2.1</b> 发布，<span>修复超过 4GB 分卷压缩包的校验失败问题，已下载用户可在条目页获取增量更新包。</span></span></li>
+          <li><span class="when">今天 08:12</span><span class="what"><b>清风系统清理 5.8</b> 上线，<span>新增浏览器缓存扫描分类与清理白名单，默认不再勾选浏览器配置目录。</span></span></li>
+          <li><span class="when">昨天 21:10</span><span class="what"><b>轻笔记 Pro 3.4</b> 更新，<span>支持 Markdown 表格编辑与导出 PDF 分页控制，同步模块暂未改动。</span></span></li>
+          <li><span class="when">昨天 16:40</span><span class="what"><b>随身文件管家 3.3</b> 安卓版推送，<span>加入重复文件识别，微信缓存清理入口移至首页第一屏。</span></span></li>
+          <li><span class="when">11 月 23 日</span><span class="what"><b>云图播放器 12.6</b> 发布，<span>H.266 解码优化，4K 播放时 CPU 占用下降约 18%。</span></span></li>
+          <li><span class="when">11 月 22 日</span><span class="what"><b>驱动精灵助手 4.1</b> 更新，<span>新增离线驱动包导出功能，可打包网卡驱动用于无网环境安装。</span></span></li>
+          <li><span class="when">11 月 20 日</span><span class="what"><b>文档转换工坊 5.0</b> 上线，<span>批量转换队列支持拖拽排序，扫描件文字识别准确率说明已更新至条目页。</span></span></li>
+          <li><span class="when">11 月 18 日</span><span class="what"><b>轻量代码编辑器 2.1</b> 发布，<span>插件市场支持按语言筛选，修复大文件打开时的语法高亮卡顿。</span></span></li>
+          <li><span class="when">11 月 15 日</span><span class="what"><b>像素修图 2.7</b> 安卓版更新，<span>大尺寸照片编辑内存占用优化，导出可选是否保留 EXIF 信息。</span></span></li>
+          <li><span class="when">11 月 12 日</span><span class="what"><b>屏幕录制台 1.9</b> 更新，<span>支持录制中暂停与分段保存，摄像头画中画位置可自定义。</span></span></li>
+          <li><span class="when">11 月 8 日</span><span class="what"><b>启动项管理器 6.6</b> 发布，<span>新增禁用后观察模式，异常时可一键恢复全部启动项。</span></span></li>
+          <li><span class="when">11 月 3 日</span><span class="what"><b>接口调试助手 4.8</b> 上线，<span>加入响应结果对比视图，支持导入 Postman 请求集合。</span></span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="card-block" id="category">
+        <div class="sec-head">
+          <div>
+            <h2>软件分类入口</h2>
+            <div class="lead">按用途定位，每个分类下列出对应条目数量与代表软件</div>
+          </div>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="/#pick"><b>系统工具</b><span>清理、启动项、驱动、磁盘管理 · 2,140 个</span></a>
+          <a class="cat" href="/#pick"><b>压缩解压</b><span>ZIP、7Z、RAR、分卷与加密压缩 · 486 个</span></a>
+          <a class="cat" href="/#pick"><b>驱动管理</b><span>显卡、网卡、声卡检测与离线包 · 312 个</span></a>
+          <a class="cat" href="/#pick"><b>办公效率</b><span>笔记、PDF 转换、批量重命名 · 1,268 个</span></a>
+          <a class="cat" href="/#pick"><b>影音播放</b><span>本地播放器、录屏、字幕匹配 · 894 个</span></a>
+          <a class="cat" href="/#pick"><b>安全防护</b><span>文件校验、密码管理、隐私清理 · 540 个</span></a>
+          <a class="cat" href="/#pick"><b>开发辅助</b><span>代码编辑、接口调试、终端工具 · 1,032 个</span></a>
+          <a class="cat" href="/#pick"><b>安卓应用</b><span>文件管理、修图、阅读与工具类 · 3,206 个</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="card-block" id="deep">
+        <div class="sec-head">
+          <div>
+            <h2>深度解析：同类软件怎么比、怎么选</h2>
+            <div class="lead">以压缩解压、系统清理、笔记工具三类高频条目为例</div>
+          </div>
+        </div>
+        <div class="article">
+          <h3>压缩解压工具：格式支持比界面更重要</h3>
+          <p>压缩解压是软件下载里最容易被低估的一类。多数人只看界面是否顺手，但真正影响使用体验的是<strong>格式覆盖范围</strong>和<strong>分卷处理能力</strong>。ZIP 是通用格式，任何系统都能直接打开；7Z 压缩率更高但需要专门工具；RAR 在素材分发场景里仍然常见；Zstandard 则是近两年在开发与备份场景中增长最快的格式，压缩速度明显优于传统方案。</p>
+          <p>如果你经常接收别人发来的素材包，建议优先选择同时支持这四种格式的工具，极速解压 7.2.1 就属于这一类。分卷压缩包是另一个判断点：一个 20GB 的素材被切成 20 个 1GB 分卷，工具能否自动按顺序识别、能否在缺少某个分卷时明确提示，直接决定你要不要手动改名。7.2.1 这次修复的正是大文件分卷校验问题，说明这类细节在实际使用中确实会出状况。</p>
+          <ul>
+            <li><strong>只处理日常文档</strong>：系统自带解压功能基本够用，无需额外安装。</li>
+            <li><strong>接收设计素材与游戏资源</strong>：优先选支持 RAR 与 7Z、带分卷校验的工具。</li>
+            <li><strong>做备份与归档</strong>：关注是否支持 Zstandard 与加密压缩，速度差异会随文件量放大。</li>
+          </ul>
+          <div class="quote">判断一个压缩工具是否可靠，最简单的办法是拿一个超过 4GB 的分卷包试一次完整解压，看它是否会在中途报错、是否能给出具体缺失的分卷编号。</div>
+
+          <h3>系统清理工具：看它“不清理”什么</h3>
+          <p>系统清理类软件的差异，不在于能扫出多少垃圾，而在于<strong>清理边界的划定</strong>。同样显示“可清理 8.6GB”，有的工具会把浏览器登录状态、软件配置文件一起删掉，有的则只处理可再生成文件。清风系统清理 5.8 在更新说明里明确列出了扫描白名单，默认不勾选浏览器配置目录，这是比较稳妥的做法。</p>
+          <p>另一个判断维度是<strong>是否提供逐项取消</strong>。扫描结果如果只能一键全清，风险就集中在你按下按钮的那一刻；能展开分类、逐项取消勾选的工具，允许你保留不确定的部分。启动项管理器 6.6 的“禁用后观察”模式思路类似：先关掉，重启验证没问题再决定是否永久禁用，出问题一键恢复。这类设计比单纯追求清理量更有价值。</p>
+          <ul>
+            <li>扫描结果应可按分类展开，而不是只有一个总数。</li>
+            <li>清理前应能看到具体文件路径，至少能看到所在目录。</li>
+            <li>注册表清理属于高风险操作，非必要不建议作为日常步骤。</li>
+          </ul>
+
+          <h3>笔记与文档工具：本地优先还是云端同步</h3>
+          <p>笔记类软件的分歧点很清楚：数据存在本机，还是存在服务端。本地优先的工具启动快、断网可用、数据在自己手里，代价是多设备同步需要自己解决；云端同步的工具换设备无缝衔接，但依赖网络与账号体系。轻笔记 Pro 3.4 走的是本地优先路线，Markdown 文件直接落在本地目录，可以用任何文本编辑器打开，这一点对长期存档很重要。</p>
+          <p>文档转换则是另一套判断标准。PDF 与 Word 互转的核心指标是<strong>版式还原度</strong>：表格是否错位、页眉页脚是否保留、图片是否被压缩。文档转换工坊 5.0 加入批量队列后，更实际的做法是拿三份典型文件先试转——一份带复杂表格的报表、一份带页眉的合同、一份扫描件，看输出结果再决定是否批量处理。</p>
+          <div class="quote">选笔记工具时，先问自己一个问题：五年后这份笔记还能不能用任意软件打开？如果答案是否定的，格式选择就值得重新考虑。</div>
+
+          <h3>安装包体积与更新频率的隐含信息</h3>
+          <p>体积是一个被低估的信号。一个只做压缩解压的工具如果安装包超过 200MB，通常意味着塞进了浏览器内核、云盘客户端或推广模块。反过来，体积过小也未必是好事，可能缺少必要的解码库或驱动组件。天空软件官网在每个条目页标注安装包体积，就是为了让这个信号可见。</p>
+          <p>更新频率同样值得看。系统工具类软件如果超过一年没有更新，在新版操作系统上出现兼容问题的概率会明显上升；而更新过于频繁、每次只改版本号的情况，也需要留意。比较合理的节奏是：功能类工具每季度有实质更新，安全类工具在发现漏洞后一周内跟进。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="card-block" id="guide">
+        <div class="sec-head">
+          <div>
+            <h2>下载与使用路径指南</h2>
+            <div class="lead">从确定需求到完成安装的四个判断步骤</div>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div>
+              <h3>先明确要解决的具体问题</h3>
+              <p>不要从“找个好用的软件”开始，而要从“我要把 30 个 PDF 合并成一个”“我的电脑开机要两分钟”这类具体问题开始。问题越具体，分类定位越准：合并 PDF 属于办公效率，开机慢属于系统工具里的启动项管理。天空软件官网的分类入口按用途划分，而不是按软件名称首字母，正是为了配合这种检索方式。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div>
+              <h3>对比三个硬指标：体积、系统版本、更新日期</h3>
+              <p>在条目列表里先看这三项。体积决定它会不会占用过多磁盘；系统版本决定能不能装在你的机器上，尤其是仍在用 Windows 10 或较老安卓版本的设备；更新日期决定它是否还在维护。三项都合适再进入下一步看功能介绍，可以省掉大量无效浏览。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div>
+              <h3>看更新说明，而不是看功能列表</h3>
+              <p>功能列表通常写得漂亮，更新说明才暴露真实状态。一个持续维护的软件，更新说明里会出现具体的问题修复，比如“修复分卷校验失败”“优化大文件内存占用”；而长期只有“优化体验”“修复已知问题”这类描述的条目，实际改动往往很小。极速解压 7.2.1 与云图播放器 12.6 的更新说明都属于前者。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div>
+              <h3>保留一个可回退的旧版本</h3>
+              <p>新版不一定更稳。安装前建议保留上一版安装包，尤其是驱动、播放器、办公套件这类改动影响面大的软件。天空软件官网的条目页保留历史版本记录，遇到新版异常时可以回退。系统工具类软件在回退前，记得先导出当前配置，避免设置丢失。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="card-block" id="faq">
+        <div class="sec-head">
+          <div>
+            <h2>常见问题</h2>
+            <div class="lead">围绕软件选择、版本与安装的实际疑问</div>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>压缩解压工具一般多久更新一次比较正常？</summary>
+            <div class="ans">主流压缩工具的更新节奏通常是每季度一次功能更新、遇到格式兼容或安全问题在一到两周内发布修复版。以 2026 年的情况看，极速解压从 7.1 到 7.2.1 间隔约两个月，属于正常范围。如果某个工具连续一年没有更新，而你的系统已经升级到新版本，建议先在小文件上测试再处理重要压缩包。</div>
+          </details>
+          <details>
+            <summary>7Z 和 ZIP 格式有什么区别，日常该选哪个？</summary>
+            <div class="ans">ZIP 的优势是通用，Windows、macOS、手机系统基本都能直接打开，适合发给不确定对方装了什么软件的人。7Z 压缩率更高，同样内容通常能小 10% 到 30%，但需要专门工具解压，适合自己归档或传输给熟悉电脑的同事。如果是素材分发、需要分卷，7Z 的分卷机制也更成熟。日常文档互传优先 ZIP，长期归档优先 7Z。</div>
+          </details>
+          <details>
+            <summary>第一次使用系统清理软件，应该从哪个功能开始？</summary>
+            <div class="ans">建议从“临时文件”和“回收站”这两项开始，它们几乎不可能影响系统运行。浏览器缓存可以清，但要注意清理后部分网站的登录状态会失效。注册表清理、驱动残留清理属于高风险项，第一次使用不建议勾选。清风系统清理 5.8 的扫描结果可以逐项展开，先只勾选前两类，观察一段时间再决定是否扩大范围。</div>
+          </details>
+          <details>
+            <summary>本地笔记工具和云端笔记工具，长期用哪个更合适？</summary>
+            <div class="ans">取决于你的使用场景。经常换设备、需要多人协作、内容以短笔记为主，云端同步更省事；内容需要长期存档、涉及工作资料不便上传、希望五年后仍能用任意软件打开，本地优先配合 Markdown 格式更稳妥。轻笔记 Pro 3.4 属于后者，文件直接存在本地目录，可以用文本编辑器打开，代价是多设备同步要自己用网盘或版本管理工具解决。</div>
+          </details>
+          <details>
+            <summary>怎么判断一个软件安装包里有没有捆绑其他程序？</summary>
+            <div class="ans">三个办法。第一，看安装包体积是否明显超出同类软件，超出往往意味着附带了额外模块。第二，安装时选择“自定义安装”而不是“快速安装”，捆绑项通常藏在自定义流程的勾选框里。第三，安装完成后检查启动项列表，用启动项管理器 6.6 这类工具看新增了哪些自启项，异常项可以直接禁用观察。</div>
+          </details>
+          <details>
+            <summary>安卓应用和 Windows 软件在选择标准上有什么不同？</summary>
+            <div class="ans">安卓端更看重权限申请范围和后台行为，一个文件管理工具如果申请通讯录权限就不合理；同时安卓版本碎片化严重，要确认最低支持版本是否覆盖你的手机系统。Windows 端更看重系统版本兼容、安装包体积与是否写入大量注册表项。两端共同的判断标准是更新日期与更新说明的具体程度，这一条在哪边都适用。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="card-block" id="comment">
+        <div class="sec-head">
+          <div>
+            <h2>用户评论</h2>
+            <div class="lead">来自条目页的真实使用反馈，含中性评价</div>
+          </div>
+        </div>
+        <div class="cmt-grid">
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2a7bf0">林</span><span class="cmt-name">林间小路 <span>11-25</span></span></div><p class="cmt-text"><b>极速解压 7.2.1</b> 的分卷识别确实修好了，之前那个 18GB 的素材包每次解到一半报错，现在一次过。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#f2870a">陈</span><span class="cmt-name">陈默的键盘 <span>11-25</span></span></div><p class="cmt-text">清风系统清理 5.8 的白名单功能挺实用，终于不用每次清完缓存再重新登录一遍网站了。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0f8a4a">周</span><span class="cmt-name">周末不加班 <span>11-24</span></span></div><p class="cmt-text">轻笔记 Pro 的表格功能还是有点简陋，调列宽要来回点，希望下个版本能拖拽调整。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a4bd6">吴</span><span class="cmt-name">吴工在看文档 <span>11-24</span></span></div><p class="cmt-text">文档转换工坊批量转 40 份合同，表格基本没错位，只有两份带合并单元格的出了问题，可以接受。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c9302c">许</span><span class="cmt-name">许三多的硬盘 <span>11-23</span></span></div><p class="cmt-text">云图播放器 12.6 播 4K 确实安静了不少，之前风扇跟起飞一样，现在基本听不见。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0b6fa8">何</span><span class="cmt-name">何处是归途 <span>11-23</span></span></div><p class="cmt-text">驱动精灵助手的离线包导出救了我一台老笔记本，网卡驱动装不上，用另一台机器导出再拷过去就好了。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2a7bf0">郑</span><span class="cmt-name">郑在写代码 <span>11-22</span></span></div><p class="cmt-text">轻量代码编辑器 2.1 打开 200MB 的日志文件不再卡了，这点比很多重型 IDE 强。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#f2870a">孙</span><span class="cmt-name">孙悟空的筋斗云 <span>11-22</span></span></div><p class="cmt-text">随身文件管家的重复文件识别一般，同名的不同文件会被误判，建议加个手动确认。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0f8a4a">马</span><span class="cmt-name">马路边边 <span>11-21</span></span></div><p class="cmt-text">屏幕录制台的暂停分段功能正好用在上课录屏，中间接电话不用重开文件，省事。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a4bd6">黄</span><span class="cmt-name">黄昏收集者 <span>11-20</span></span></div><p class="cmt-text">像素修图的曲线工具做得不错，就是导出大图时等得有点久，8MB 的照片要转三四秒。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c9302c">罗</span><span class="cmt-name">罗盘指北 <span>11-19</span></span></div><p class="cmt-text">启动项管理器的禁用后观察模式很好用，之前不敢乱关，现在可以试了再决定。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0b6fa8">高</span><span class="cmt-name">高处的风 <span>11-18</span></span></div><p class="cmt-text">接口调试助手的响应对比视图挺实用，改完字段一眼就能看出差异，比开两个窗口方便。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2a7bf0">谢</span><span class="cmt-name">谢耳朵的猫 <span>11-17</span></span></div><p class="cmt-text">希望压缩工具能加个右键菜单直接压缩到指定格式，现在每次都要先打开主界面。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#f2870a">韩</span><span class="cmt-name">韩梅梅的笔记 <span>11-16</span></span></div><p class="cmt-text">轻笔记的本地存储是我选它的主要原因，工作资料不想往云上放，Markdown 格式也不怕以后打不开。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#0f8a4a">曹</span><span class="cmt-name">曹小满 <span>11-15</span></span></div><p class="cmt-text">清风系统清理扫出来的东西比预期少，不过想想也对，现在系统自己清理得挺勤快。</p></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a4bd6">邓</span><span class="cmt-name">邓布利多的抽屉 <span>11-13</span></span></div><p class="cmt-text">文档转换工坊的扫描件识别还行，手写体基本认不出来，印刷体准确率大概八成。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="card-block" id="news">
+        <div class="sec-head">
+          <div>
+            <h2>软件领域相关资讯</h2>
+            <div class="lead">条目上线、版本策略与社区讨论焦点</div>
+          </div>
+        </div>
+        <div class="info-list">
+          <article class="info">
+            <img src="https://picsum.photos/seed/tiankong-zstd1125/600/400" width="600" height="400" loading="lazy" alt="Zstandard 压缩格式支持情况资讯配图">
+            <div>
+              <h3>Zstandard 支持成压缩工具新标配</h3>
+              <div class="d">2026-11-25</div>
+              <p>11 月新增与更新的压缩条目中，多数已标注 Zstandard 支持，备份与素材归档场景使用比例上升。</p>
+            </div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/tiankong-qingli1123/600/400" width="600" height="400" loading="lazy" alt="系统清理工具白名单机制资讯配图">
+            <div>
+              <h3>清理工具转向白名单机制，误删投诉下降</h3>
+              <div class="d">2026-11-23</div>
+              <p>清风系统清理 5.8 等条目引入清理白名单后，浏览器配置目录默认不再被勾选，社区反馈趋于正面。</p>
+            </div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/tiankong-biji1121/600/400" width="600" height="400" loading="lazy" alt="本地优先笔记工具资讯配图">
+            <div>
+              <h3>本地优先笔记工具下载量持续走高</h3>
+              <div class="d">2026-11-21</div>
+              <p>轻笔记 Pro 3.4 更新后一周内下载量增长明显，Markdown 格式与本地目录存储是主要选择理由。</p>
+            </div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/tiankong-h2661119/600/400" width="600" height="400" loading="lazy" alt="H.266 解码优化资讯配图">
+            <div>
+              <h3>H.266 解码优化覆盖更多播放器条目</h3>
+              <div class="d">2026-11-19</div>
+              <p>云图播放器 12.6 更新后，4K 高码率片源的硬件解码占用下降，同类条目陆续跟进相关优化。</p>
+            </div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/tiankong-qudong1115/600/400" width="600" height="400" loading="lazy" alt="离线驱动包导出功能资讯配图">
+            <div>
+              <h3>离线驱动包导出成为驱动工具差异化功能</h3>
+              <div class="d">2026-11-15</div>
+              <p>驱动精灵助手 4.1 加入离线包导出后，无网环境安装网卡驱动的需求得到覆盖，社区讨论集中在此功能。</p>
+            </div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/tiankong-anji1108/600/400" width="600" height="400" loading="lazy" alt="安卓应用权限说明资讯配图">
+            <div>
+              <h3>安卓应用条目新增权限范围标注</h3>
+              <div class="d">2026-11-08</div>
+              <p>安卓类条目开始标注申请权限范围，文件管理类应用是否申请通讯录权限成为用户主要关注点。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="card-block" id="related">
+        <div class="sec-head">
+          <div>
+            <h2>延伸方向与相关条目</h2>
+            <div class="lead">按具体用途延伸，与热门推荐角度互补</div>
+          </div>
+        </div>
+        <div class="rel-grid">
+          <a href="/#pick">分卷压缩包修复方法 <i>486 条</i></a>
+          <a href="/#pick">浏览器缓存单独清理 <i>312 条</i></a>
+          <a href="/#pick">Markdown 表格编辑工具 <i>268 条</i></a>
+          <a href="/#pick">扫描件文字识别转换 <i>194 条</i></a>
+          <a href="/#pick">4K 视频硬件解码设置 <i>176 条</i></a>
+          <a href="/#pick">离线网卡驱动安装 <i>142 条</i></a>
+          <a href="/#pick">安卓重复文件识别 <i>238 条</i></a>
+          <a href="/#pick">接口请求结果对比 <i>116 条</i></a>
+        </div>
+      </section>
+
+      <!-- 11 热门榜单与版本时间线 -->
+      <section class="card-block" id="rank">
+        <div class="sec-head">
+          <div>
+            <h2>今日热门下载榜与版本时间线</h2>
+            <div class="lead">按 11 月 25 日下载热度排序，并附近期版本节点</div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px" class="rank-wrap">
+          <div>
+            <div class="rail-title" style="margin-bottom:12px">今日下载榜 TOP 8</div>
+            <ol class="rank-list">
+              <li><span><span class="rn">极速解压 7.2.1</span><span class="rd">压缩解压 · 今日下载 18,402</span></span></li>
+              <li><span><span class="rn">清风系统清理 5.8</span><span class="rd">系统工具 · 今日下载 15,286</span></span></li>
+              <li><span><span class="rn">随身文件管家 3.3</span><span class="rd">安卓应用 · 今日下载 12,940</span></span></li>
+              <li><span><span class="rn">云图播放器 12.6</span><span class="rd">影音播放 · 今日下载 9,715</span></span></li>
+              <li><span><span class="rn">轻笔记 Pro 3.4</span><span class="rd">办公效率 · 今日下载 8,608</span></span></li>
+              <li><span><span class="rn">驱动精灵助手 4.1</span><span class="rd">系统工具 · 今日下载 7,342</span></span></li>
+              <li><span><span class="rn">文档转换工坊 5.0</span><span class="rd">办公效率 · 今日下载 6,180</span></span></li>
+              <li><span><span class="rn">轻量代码编辑器 2.1</span><span class="rd">开发辅助 · 今日下载 5,024</span></span></li>
+            </ol>
+          </div>
+          <div>
+            <div class="rail-title" style="margin-bottom:12px">近期版本时间线</div>
+            <div class="timeline">
+              <div class="tl-item"><div class="ver">11 月 25 日 <em>极速解压 7.2.1</em></div><p>修复大文件分卷校验失败，提供增量更新包。</p></div>
+              <div class="tl-item"><div class="ver">11 月 25 日 <em>清风系统清理 5.8</em></div><p>新增浏览器缓存分类与清理白名单。</p></div>
+              <div class="tl-item"><div class="ver">11 月 24 日 <em>轻笔记 Pro 3.4</em></div><p>支持 Markdown 表格编辑与导出分页控制。</p></div>
+              <div class="tl-item"><div class="ver">11 月 23 日 <em>云图播放器 12.6</em></div><p>H.266 解码优化，4K 播放占用下降。</p></div>
+              <div class="tl-item"><div class="ver">11 月 20 日 <em>文档转换工坊 5.0</em></div><p>批量队列支持拖拽排序，新增扫描件识别。</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="rail rail-right" aria-label="辅助信息">
+      <div class="rail-card">
+        <div class="rail-title">本周下载榜</div>
+        <ol class="rank-list">
+          <li><span><span class="rn">极速解压 7.2.1</span><span class="rd">压缩解压 · 热度 98</span></span></li>
+          <li><span><span class="rn">清风系统清理 5.8</span><span class="rd">系统工具 · 热度 95</span></span></li>
+          <li><span><span class="rn">轻笔记 Pro 3.4</span><span class="rd">办公效率 · 热度 92</span></span></li>
+          <li><span><span class="rn">云图播放器 12.6</span><span class="rd">影音播放 · 热度 90</span></span></li>
+          <li><span><span class="rn">驱动精灵助手 4.1</span><span class="rd">系统工具 · 热度 88</span></span></li>
+          <li><span><span class="rn">随身文件管家 3.3</span><span class="rd">安卓应用 · 热度 84</span></span></li>
+        </ol>
+      </div>
+      <div class="rail-card">
+        <div class="rail-title">最新上架</div>
+        <ul class="uplist">
+          <li><span class="u-name">接口调试助手 4.8</span><br><span class="u-info">开发辅助 · 92.4 MB</span><br><span class="u-time">11 月 3 日</span></li>
+          <li><span class="u-name">启动项管理器 6.6</span><br><span class="u-info">系统工具 · 9.8 MB</span><br><span class="u-time">11 月 8 日</span></li>
+          <li><span class="u-name">屏幕录制台 1.9</span><br><span class="u-info">影音播放 · 33.1 MB</span><br><span class="u-time">11 月 12 日</span></li>
+          <li><span class="u-name">像素修图 2.7</span><br><span class="u-info">安卓应用 · 46.2 MB</span><br><span class="u-time">11 月 15 日</span></li>
+        </ul>
+      </div>
+      <div class="rail-card">
+        <div class="rail-title">下载须知</div>
+        <p style="font-size:12.5px;line-height:1.8;color:var(--ink-3)">条目页标注安装包体积、支持系统版本与最近更新日期，安装前建议核对系统版本。系统工具类软件建议保留上一版安装包，便于回退。</p>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="f-brand">
+        <a class="brand" href="/#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="天空软件图形标志">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#1b4f9e"/>
+            <path d="M9 26.5c0-3.2 2.6-5.8 5.8-5.8.6 0 1.2.1 1.7.3 1.2-2.9 4-4.9 7.3-4.9 4.4 0 7.9 3.5 7.9 7.9 0 .4 0 .8-.1 1.2 1.4.6 2.4 2 2.4 3.6 0 2.2-1.8 4-4 4H13c-2.2 0-4-1.8-4-4z" fill="#fff" opacity=".95"/>
+            <path d="M16 33.2h8.4" stroke="#f2870a" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <span class="cn">天空软件官网</span>
+            <span class="en">SKY SOFTWARE</span>
+          </span>
+        </a>
+        <p>按用途归类的软件条目库，覆盖系统工具、压缩解压、办公效率、影音播放、开发辅助与安卓应用，每个条目标注版本、体积与更新日期。</p>
+      </div>
+      <div class="f-col">
+        <h4>软件分类</h4>
+        <ul>
+          <li><a href="/#category">系统工具</a></li>
+          <li><a href="/#category">压缩解压</a></li>
+          <li><a href="/#category">驱动管理</a></li>
+          <li><a href="/#category">办公效率</a></li>
+          <li><a href="/#category">影音播放</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="/#pick">精选推荐</a></li>
+          <li><a href="/#latest">最新更新</a></li>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">下载指南</a></li>
+          <li><a href="/#rank">热门榜单</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#comment">用户评论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+          <li><a href="/#related">延伸方向</a></li>
+          <li><a href="/#overview">领域概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>本站收录的软件条目信息、下载热度与评论内容为示例数据，用于展示条目组织方式；版本号、体积与更新日期以条目页说明为准。</span>
+      <span>© 2026 天空软件官网 · 内容同步时间 2026-11-25</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var grid = document.getElementById('pickGrid');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var noResult = document.getElementById('noResult');
+  var qInput = document.getElementById('q');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeCat = 'all';
+
+  function apply(){
+    var kw = (qInput && qInput.value ? qInput.value : '').trim().toLowerCase();
+    var cards = grid.querySelectorAll('.pick');
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat') || 'all';
+      apply();
+    });
+  });
+
+  if(searchBtn){ searchBtn.addEventListener('click', apply); }
+  if(qInput){
+    qInput.addEventListener('input', apply);
+    qInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); apply(); }
+    });
+  }
+
+  var mq = window.matchMedia('(max-width: 760px)');
+  var rankWrap = document.querySelector('.rank-wrap');
+  function fixRank(){
+    if(!rankWrap) return;
+    rankWrap.style.gridTemplateColumns = mq.matches ? '1fr' : 'minmax(0,1fr) minmax(0,1fr)';
+    rankWrap.style.gap = mq.matches ? '22px' : '26px';
+  }
+  fixRank();
+  if(mq.addEventListener){ mq.addEventListener('change', fixRank); }
+  else if(mq.addListener){ mq.addListener(fixRank); }
+})();
+</script>
+</body>
+                                                </html>
